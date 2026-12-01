@@ -49,7 +49,7 @@ def main():
                 time.sleep(1)
                 live.update(get_system_table())
     except KeyboardInterrupt: # program interrupted by user
-        console.print("\b[bold red]Monitor stopped cleanly.[/bold red]")
+        console.print("[bold red]Monitor stopped cleanly.[/bold red]")
         
 
 if __name__ == "__main__":
